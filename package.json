@@ -142,6 +142,7 @@
   },
   "allowScripts": {
     "mongodb-memory-server": true,
-    "unrs-resolver": true
+    "unrs-resolver": true,
+    "@scarf/scarf": true
   }
 }
